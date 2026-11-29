@@ -36,7 +36,6 @@ I’m gradually adding new public experiments, patterns and small tools when pos
 
 ## 📫 Get in touch
 [LinkedIn](https://www.linkedin.com/in/christiangoran/)  
-Email: **christian.goran@gmail.com**
 
 ---
 
